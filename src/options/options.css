@@ -885,7 +885,7 @@ h1 {
   padding: 0 15px;
   border: 1px solid var(--ct-border, #d8dee8);
   border-radius: 10px;
-  background: var(--ct-surface, #fff);
+  background: var(--ct-raised, #fff);
   color: var(--ct-text, #344054);
   cursor: pointer;
   font-size: 13px;
@@ -915,6 +915,7 @@ h1 {
 }
 
 .history-limit-controls input {
+  background-color: var(--ct-raised, #fff);
   width: 100px;
   min-height: 42px;
   box-sizing: border-box;
@@ -941,7 +942,7 @@ h1 {
   padding: 0 38px 0 13px;
   border: 1px solid var(--ct-border, #d8dee8);
   border-radius: 10px;
-  background-color: var(--ct-surface, #fff);
+  background-color: var(--ct-raised, #fff);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%237b8799' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-position: right 11px center;
   background-repeat: no-repeat;
@@ -967,7 +968,7 @@ h1 {
   overflow: hidden;
   border: 1px solid var(--ct-border, #d8dee8);
   border-radius: 10px;
-  background: var(--ct-surface, #fff);
+  background: var(--ct-raised, #fff);
 }
 
 .stepper button,
@@ -978,7 +979,7 @@ h1 {
 }
 
 .stepper button {
-  background: var(--ct-surface, #fff);
+  background: var(--ct-raised, #fff);
   color: var(--ct-accent, #315be8);
   cursor: pointer;
   font-size: 21px;
@@ -1242,7 +1243,7 @@ h1 {
   border: 1px solid var(--ct-border, #dce1e9);
   border-radius: 10px;
   outline: none;
-  background: var(--ct-subtle, #fbfcfe);
+  background: var(--ct-raised, #fbfcfe);
   color: var(--ct-text, #273245);
   font: inherit;
   font-size: 13px;
@@ -1253,7 +1254,7 @@ h1 {
 .editor-grid textarea:focus {
   border-color: var(--ct-accent, #7d9aff);
   box-shadow: 0 0 0 3px var(--ct-shadow, rgba(49, 91, 232, .1));
-  background: var(--ct-surface, #fff);
+  background: var(--ct-raised, #fff);
 }
 
 .editor-actions {
@@ -2929,4 +2930,4 @@ h1 {
 
 /* Keep native fields in the same scheme as their surrounding cards. */
 input, textarea, select, option { color-scheme: var(--ct-scheme, light dark); }
-.feedback-card textarea, .feedback-card input { background-color: var(--ct-surface, #fff); }
+.feedback-card textarea, .feedback-card input { background-color: var(--ct-raised, #fff); }

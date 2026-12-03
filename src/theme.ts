@@ -19,7 +19,7 @@ export async function saveColorTheme(theme: ColorTheme) {
 
 // Neutral charcoal surfaces match browser chrome; pale blue accents retain contrast.
 const darkPalette = {
-  "--ct-canvas": "#202124",
+  "--ct-canvas": "#18191c",
   "--ct-surface": "#292a2d",
   "--ct-raised": "#35363a",
   "--ct-subtle": "#25262a",
