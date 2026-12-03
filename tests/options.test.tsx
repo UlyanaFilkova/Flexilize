@@ -21,6 +21,17 @@ describe("options page", () => {
     await screen.findByRole("heading", {name: "Настройки"});
   });
 
+  it("saves and immediately applies all appearance choices", async () => {
+    const theme = await screen.findByRole("combobox", {name: "Цветовая тема"});
+    await waitFor(() => expect((theme as HTMLSelectElement).disabled).toBe(false));
+    expect((theme as HTMLSelectElement).value).toBe("system");
+    for (const value of ["dark", "light", "system"]) {
+      await userEvent.selectOptions(theme, value);
+      await waitFor(() => expect(storageData.colorTheme).toBe(value));
+      expect(document.documentElement.getAttribute("data-ct-theme")).toBe(value);
+    }
+  });
+
   it("shows all navigation sections and the selected section title", async () => {
     expect(screen.getByRole("button", {name: /Все настройки/})).toBeTruthy();
     expect(screen.getByRole("button", {name: /^Активация$/})).toBeTruthy();

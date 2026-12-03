@@ -1,3 +1,4 @@
+import {COLOR_THEME_KEY, initializePageTheme, getColorTheme, normalizeColorTheme, saveColorTheme, type ColorTheme} from "../theme";
 import {Fragment, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode} from "react";
 import {createRoot} from "react-dom/client";
 import {useDropzone} from "react-dropzone";
@@ -37,6 +38,8 @@ import {
 } from "../settings";
 import {helpExamples} from "./help-examples";
 import "./options.css";
+
+initializePageTheme();
 
 type Page = "settings" | "history" | "help" | "review" | "welcome";
 type HistorySection = "records" | "export";
@@ -949,12 +952,50 @@ function ActivationIllustration({kind, shortcut = "Ctrl + Shift + ]"}: {kind: "w
             {kind === "context" && <div className="activation-preview-result activation-preview-context-result"><div className="activation-preview-result-source"><strong translate="no" lang={example.sourceLanguage}>{example.context.source}</strong><em><SoundIcon /></em></div><span /><b translate="no" lang={example.targetLanguage}>{example.context.translation}</b></div>}
             {kind === "context" && <div className="activation-preview-context-menu"><span>Копировать</span><b><img className="activation-preview-brand-icon" src="../icons/icon-32.png" alt="" />Context Translator</b><span>Искать в интернете</span></div>}
             {kind === "shortcut" && <div className="activation-preview-shortcut">{shortcut.split(" + ").map((key) => <span key={key}>{key}</span>)}<i>↵</i></div>}
-            {(kind === "button" || kind === "context") && <svg className="activation-preview-cursor" viewBox="0 0 24 28"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="#315be8" strokeWidth="1.8" strokeLinejoin="round" /></svg>}
+            {(kind === "button" || kind === "context") && <svg className="activation-preview-cursor" viewBox="0 0 24 28"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="var(--ct-accent, #315be8)" strokeWidth="1.8" strokeLinejoin="round" /></svg>}
           </>
         )}
       </div>
     </div>
   );
+}
+
+function ThemeSetting() {
+  const [theme, setTheme] = useState<ColorTheme>("system");
+  const [loading, setLoading] = useState(true);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    let changed = false;
+    const onChanged = (changes: Record<string, browser.Storage.StorageChange>, area: string) => {
+      if (area !== "local" || !changes[COLOR_THEME_KEY]) return;
+      changed = true;
+      setTheme(normalizeColorTheme(changes[COLOR_THEME_KEY].newValue));
+    };
+    browser.storage.onChanged.addListener(onChanged);
+    void getColorTheme().then(value => { if (!changed) setTheme(value); }).catch(() => setError("Не удалось загрузить настройки")).finally(() => setLoading(false));
+    return () => browser.storage.onChanged.removeListener?.(onChanged);
+  }, []);
+  const changeTheme = async (value: ColorTheme) => {
+    setSaving(true);
+    setError("");
+    try {
+      await saveColorTheme(value);
+      setTheme(value);
+    } catch (_error) {
+      setError("Не удалось сохранить настройку");
+    } finally {
+      setSaving(false);
+    }
+  };
+  return <div className="setting-row setting-row-secondary">
+    <div className="setting-copy"><h2>{translate("Цветовая тема")}</h2><p>{translate("Автоматически подстраивается под тему браузера или выбирается вручную.")}</p>{error && <p className="settings-error" role="alert">{translate(error)}</p>}</div>
+    <select className="setting-select" aria-label={translate("Цветовая тема")} value={theme} disabled={loading || saving} onChange={(event) => void changeTheme(event.target.value as ColorTheme)}>
+      <option value="system">{translate("Как в браузере")}</option>
+      <option value="light">{translate("Светлая")}</option>
+      <option value="dark">{translate("Тёмная")}</option>
+    </select>
+  </div>;
 }
 
 function TranslationSettings() {
@@ -1023,6 +1064,7 @@ function TranslationSettings() {
               {sortedInterfaceLanguageOptions.map(([language, label]) => <option key={language} value={language}>{label}</option>)}
             </select>
           </div>
+          <ThemeSetting />
           {error && <div className="settings-error" role="alert">{error}</div>}
         </section>
       </div>
@@ -1569,7 +1611,7 @@ function AnimatedHelpExample({className, children, onPlayingChange}: {className:
 }
 
 function DemoCursor() {
-  return <svg className="help-demo-cursor" viewBox="0 0 24 28" aria-hidden="true"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="#315be8" strokeWidth="1.8" strokeLinejoin="round" /></svg>;
+  return <svg className="help-demo-cursor" viewBox="0 0 24 28" aria-hidden="true"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="var(--ct-accent, #315be8)" strokeWidth="1.8" strokeLinejoin="round" /></svg>;
 }
 
 function SelectionHelpExample() {
@@ -1637,7 +1679,7 @@ function TranslatorHelpExample() {
           <div className="visual-language-row" dir="ltr"><span><bdi translate="no">{example.email.sourceName}</bdi><span aria-hidden="true">⌄</span></span><b>⇄</b><span><bdi translate="no">{example.email.targetName}</bdi><span aria-hidden="true">⌄</span></span></div>
           <div className="visual-translator-panes" dir="ltr">
             <div dir={example.targetDirection}><small>Исходный текст</small><p className="visual-translator-input" lang={example.email.sourceLanguage} translate="no" dir={example.email.sourceDirection} style={exampleTypingStyle(example.email.source, example.email.sourceDirection)}>{example.email.source}</p><i className="visual-copy-icon" /></div>
-            <div dir={example.targetDirection}><small>Перевод</small><p lang={example.email.targetLanguage} translate="no" dir={example.email.targetDirection}>{example.email.translation}</p><i className="visual-copy-icon"><span className="visual-copy-check">✓</span><svg className="visual-copy-cursor" viewBox="0 0 24 28"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="#315be8" strokeWidth="1.8" strokeLinejoin="round" /></svg></i></div>
+            <div dir={example.targetDirection}><small>Перевод</small><p lang={example.email.targetLanguage} translate="no" dir={example.email.targetDirection}>{example.email.translation}</p><i className="visual-copy-icon"><span className="visual-copy-check">✓</span><svg className="visual-copy-cursor" viewBox="0 0 24 28"><path d="M3 2v21l5-5 4 8 4-2-4-8h8Z" fill="#fff" stroke="var(--ct-accent, #315be8)" strokeWidth="1.8" strokeLinejoin="round" /></svg></i></div>
           </div>
         </div>
       </div>
@@ -1749,10 +1791,10 @@ function ExportHelpExample() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [selectionRevision, setSelectionRevision] = useState(0);
   const variants = [
-    {title: "Карточки для повторения", formats: ["Anki CSV", "Anki TSV"], description: "Импортируйте слова в Anki и повторяйте их по расписанию.", color: "#9b4b23", tint: "#fff2e8", kind: "anki"},
-    {title: "Таблицы и анализ", formats: ["XLSX", "CSV", "TSV"], description: "Открывайте переводы в Excel и Google Таблицах, сортируйте и фильтруйте записи.", color: "#237a56", tint: "#eaf7ef", kind: "table"},
-    {title: "Чтение и печать", formats: ["PDF", "HTML", "MD", "TXT"], description: "Сохраняйте словарь для чтения, заметок и печати.", color: "#315be8", tint: "#edf2ff", kind: "document"},
-    {title: "Структурированные данные", formats: ["JSON"], description: "Используйте данные записей в собственных инструментах и технических сценариях.", color: "#8050b8", tint: "#f4edfc", kind: "json"}
+    {title: "Карточки для повторения", formats: ["Anki CSV", "Anki TSV"], description: "Импортируйте слова в Anki и повторяйте их по расписанию.", color: "var(--ct-warm, #9b4b23)", tint: "var(--ct-warm-bg, #fff2e8)", kind: "anki"},
+    {title: "Таблицы и анализ", formats: ["XLSX", "CSV", "TSV"], description: "Открывайте переводы в Excel и Google Таблицах, сортируйте и фильтруйте записи.", color: "var(--ct-success, #237a56)", tint: "var(--ct-success-bg, #eaf7ef)", kind: "table"},
+    {title: "Чтение и печать", formats: ["PDF", "HTML", "MD", "TXT"], description: "Сохраняйте словарь для чтения, заметок и печати.", color: "var(--ct-accent, #315be8)", tint: "var(--ct-accent-bg, #edf2ff)", kind: "document"},
+    {title: "Структурированные данные", formats: ["JSON"], description: "Используйте данные записей в собственных инструментах и технических сценариях.", color: "var(--ct-purple, #8050b8)", tint: "var(--ct-purple-bg, #f4edfc)", kind: "json"}
   ];
   useEffect(() => {
     if (!playing) return;
@@ -1791,7 +1833,7 @@ function ExportHelpExample() {
   );
 }
 
-function Icon({children}: {children: ReactNode}) { return <svg viewBox="0 0 24 24" aria-hidden="true">{children}</svg>; }
+function Icon({children}: {children: ReactNode}) { return <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{children}</svg>; }
 function MenuIcon() { return <Icon><path d="M4 6h16M4 12h16M4 18h16"/></Icon>; }
 function CloseIcon() { return <Icon><path d="m6 6 12 12M18 6 6 18"/></Icon>; }
 function HistoryIcon() { return <Icon><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></Icon>; }

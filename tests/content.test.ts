@@ -34,6 +34,13 @@ describe("standalone translator content UI", () => {
       return element!;
     });
     const shadow = host.shadowRoot!;
+    await browserMock.storage.local.set({colorTheme: "dark"});
+    expect(host.getAttribute("data-ct-theme")).toBe("dark");
+    await browserMock.storage.local.set({colorTheme: "light"});
+    expect(host.getAttribute("data-ct-theme")).toBe("light");
+    await browserMock.storage.local.set({colorTheme: "system"});
+    expect(host.getAttribute("data-ct-theme")).toBe("system");
+
     expect(shadow.querySelector(".translator")?.getAttribute("aria-label")).toBe("Translator");
     expect(shadow.querySelector(".translator-input")?.getAttribute("placeholder")).toBe("Enter text");
     expect(shadow.querySelector(".translator-shortcut-hint")?.textContent).toBe("Ctrl + Shift + '");

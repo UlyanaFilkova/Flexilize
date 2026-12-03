@@ -1,3 +1,4 @@
+import {initializePageTheme} from "../theme";
 import browser from "webextension-polyfill";
 import type {ExportFormat} from "../export";
 import {
@@ -15,6 +16,8 @@ import {errorMessage, type TranslationRecord} from "../types";
 import {uniqueTranslationForms} from "../translation-variants";
 import {loadInterfaceLanguage, observeLocalizedDom, setActiveLanguage, translate, type InterfaceLanguage} from "../i18n";
 import {getExtensionSettings, ONBOARDING_COMPLETED_KEY} from "../settings";
+
+initializePageTheme();
 
 const extensionApi = browser;
 const listElement = document.querySelector<HTMLOListElement>("#records")!;
