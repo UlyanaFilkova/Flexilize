@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Tekst źródłowy · {language}",
   "ui.help-transcription-and-speech-description": "Transkrypcja pokazuje, jak wymówić zaznaczone słowo. Odsłuchaj jego wymowę z wybraną {speed}.",
   "ui.help-translator-shortcut-instructions": "Użyj skrótu klawiaturowego. Możesz zobaczyć domyślny skrót lub ustawić własny w {settings}.",
-  "ui.help-default-languages-instructions": "Możesz ustawić {languages}. Język źródłowy i docelowy dla tłumacza są konfigurowane oddzielnie od języka do tłumaczenia zaznaczeń."
+  "ui.help-default-languages-instructions": "Możesz ustawić {languages}. Język źródłowy i docelowy dla tłumacza są konfigurowane oddzielnie od języka do tłumaczenia zaznaczeń.",
+  "ui.color-theme": "Motyw kolorystyczny",
+  "ui.color-theme-description": "Automatycznie dopasuj motyw do przeglądarki lub wybierz go ręcznie.",
+  "ui.color-theme-system": "Jak w przeglądarce",
+  "ui.color-theme-light": "Jasny",
+  "ui.color-theme-dark": "Ciemny"
 }

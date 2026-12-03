@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Izvorni tekst · {language}",
   "ui.help-transcription-and-speech-description": "Transkripcija pokazuje kako se izgovara označena riječ. Glasovno čitanje omogućuje slušanje izgovora pri odabranoj {speed}.",
   "ui.help-translator-shortcut-instructions": "Upotrijebite tipkovnički prečac. Možete vidjeti zadani prečac ili postaviti vlastiti u {settings}-u.",
-  "ui.help-default-languages-instructions": "Možete postaviti {languages}. Izvorni i ciljni jezici za prevoditelja konfigurirani su zasebno od jezika za prevođenje odabira."
+  "ui.help-default-languages-instructions": "Možete postaviti {languages}. Izvorni i ciljni jezici za prevoditelja konfigurirani su zasebno od jezika za prevođenje odabira.",
+  "ui.color-theme": "Tema boja",
+  "ui.color-theme-description": "Automatski prati temu preglednika ili je odaberi ručno.",
+  "ui.color-theme-system": "Prema pregledniku",
+  "ui.color-theme-light": "Svijetla",
+  "ui.color-theme-dark": "Tamna"
 }

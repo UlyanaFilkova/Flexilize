@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Изворни текст · {language}",
   "ui.help-transcription-and-speech-description": "Транскрипција показује како се изговара изабрана реч. Гласовно читање омогућава да чујете изговор при изабраној {speed}.",
   "ui.help-translator-shortcut-instructions": "Користите пречицу на тастатури. Можете видети подразумевану пречицу или подесити своју у {settings}.",
-  "ui.help-default-languages-instructions": "Можете подесити {languages}. Изворни и циљни језици за преводиоца се конфигуришу одвојено од језика за превођење избора."
+  "ui.help-default-languages-instructions": "Можете подесити {languages}. Изворни и циљни језици за преводиоца се конфигуришу одвојено од језика за превођење избора.",
+  "ui.color-theme": "Тема боја",
+  "ui.color-theme-description": "Аутоматски прати тему прегледача или је изабери ручно.",
+  "ui.color-theme-system": "Као у прегледачу",
+  "ui.color-theme-light": "Светла",
+  "ui.color-theme-dark": "Тамна"
 }

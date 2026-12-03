@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Teks sumber · {language}",
   "ui.help-transcription-and-speech-description": "Transkripsi menunjukkan cara menyebut perkataan yang dipilih. Gunakan suara untuk mendengar sebutannya pada {speed} yang dipilih.",
   "ui.help-translator-shortcut-instructions": "Gunakan pintasan papan kekunci. Anda boleh melihat pintasan lalai atau menetapkan sendiri di {settings}.",
-  "ui.help-default-languages-instructions": "Anda boleh menetapkan {languages}. Bahasa sumber dan sasaran untuk penterjemah dikonfigurasikan secara berasingan daripada bahasa untuk menterjemah pilihan."
+  "ui.help-default-languages-instructions": "Anda boleh menetapkan {languages}. Bahasa sumber dan sasaran untuk penterjemah dikonfigurasikan secara berasingan daripada bahasa untuk menterjemah pilihan.",
+  "ui.color-theme": "Tema warna",
+  "ui.color-theme-description": "Ikut tema pelayar secara automatik atau pilih secara manual.",
+  "ui.color-theme-system": "Ikut pelayar",
+  "ui.color-theme-light": "Cerah",
+  "ui.color-theme-dark": "Gelap"
 }

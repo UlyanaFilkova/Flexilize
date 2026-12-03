@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Исходный текст · {language}",
   "ui.help-transcription-and-speech-description": "Транскрипция подскажет, как читается выделенное слово. А озвучка позволит услышать его произношение на заданной {speed}.",
   "ui.help-translator-shortcut-instructions": "Используйте горячие клавиши. Посмотреть комбинацию клавиш по умолчанию или задать свою можно в {settings}.",
-  "ui.help-default-languages-instructions": "Вы можете задать {languages}. Исходный язык и язык результата для переводчика настраиваются отдельно от языка перевода по выделению."
+  "ui.help-default-languages-instructions": "Вы можете задать {languages}. Исходный язык и язык результата для переводчика настраиваются отдельно от языка перевода по выделению.",
+  "ui.color-theme": "Цветовая тема",
+  "ui.color-theme-description": "Автоматически подстраивается под тему браузера или выбирается вручную.",
+  "ui.color-theme-system": "Как в браузере",
+  "ui.color-theme-light": "Светлая",
+  "ui.color-theme-dark": "Тёмная"
 }

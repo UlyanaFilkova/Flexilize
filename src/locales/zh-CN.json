@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "源文本 · {language}",
   "ui.help-transcription-and-speech-description": "转录显示所选单词的发音。使用语音功能可以听到在所选 {speed} 的发音。",
   "ui.help-translator-shortcut-instructions": "使用键盘快捷键。您可以在 {settings} 查看默认快捷键或设置自己的快捷键。",
-  "ui.help-default-languages-instructions": "您可以设置 {languages}。翻译器的源语言和目标语言与用于翻译选定内容的语言是分开配置的。"
+  "ui.help-default-languages-instructions": "您可以设置 {languages}。翻译器的源语言和目标语言与用于翻译选定内容的语言是分开配置的。",
+  "ui.color-theme": "颜色主题",
+  "ui.color-theme-description": "自动跟随浏览器主题，或手动选择主题。",
+  "ui.color-theme-system": "跟随浏览器",
+  "ui.color-theme-light": "浅色",
+  "ui.color-theme-dark": "深色"
 }

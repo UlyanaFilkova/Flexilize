@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Texte source · {language}",
   "ui.help-transcription-and-speech-description": "La transcription indique comment prononcer le mot sélectionné. Écoutez sa prononciation à la {speed} choisie grâce à la synthèse vocale.",
   "ui.help-translator-shortcut-instructions": "Utilisez un raccourci clavier. Vous pouvez consulter le raccourci par défaut ou définir le vôtre dans les {settings}.",
-  "ui.help-default-languages-instructions": "Vous pouvez définir les {languages}. Les langues source et cible pour le traducteur sont configurées séparément de la langue pour la traduction des sélections."
+  "ui.help-default-languages-instructions": "Vous pouvez définir les {languages}. Les langues source et cible pour le traducteur sont configurées séparément de la langue pour la traduction des sélections.",
+  "ui.color-theme": "Thème de couleur",
+  "ui.color-theme-description": "Suivre automatiquement le thème du navigateur ou le choisir manuellement.",
+  "ui.color-theme-system": "Comme le navigateur",
+  "ui.color-theme-light": "Clair",
+  "ui.color-theme-dark": "Sombre"
 }

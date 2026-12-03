@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "原文 · {language}",
   "ui.help-transcription-and-speech-description": "抄寫功能顯示所選單詞的發音。使用語音可聽取選定 {speed} 的發音。",
   "ui.help-translator-shortcut-instructions": "使用鍵盤快捷鍵。您可以在 {settings} 查看默認快捷鍵或設置自己的快捷鍵。",
-  "ui.help-default-languages-instructions": "您可以設置 {languages}。翻譯器的源語言和目標語言與選取內容翻譯的語言分開配置。"
+  "ui.help-default-languages-instructions": "您可以設置 {languages}。翻譯器的源語言和目標語言與選取內容翻譯的語言分開配置。",
+  "ui.color-theme": "色彩主題",
+  "ui.color-theme-description": "自動跟隨瀏覽器主題，或手動選擇主題。",
+  "ui.color-theme-system": "跟隨瀏覽器",
+  "ui.color-theme-light": "淺色",
+  "ui.color-theme-dark": "深色"
 }

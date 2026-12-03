@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Văn bản gốc · {language}",
   "ui.help-transcription-and-speech-description": "Phiên âm hiển thị cách phát âm từ đã chọn. Sử dụng giọng nói để nghe cách phát âm của nó tại {speed} đã chọn.",
   "ui.help-translator-shortcut-instructions": "Sử dụng phím tắt. Bạn có thể xem phím tắt mặc định hoặc thiết lập phím tắt riêng của mình trong {settings}.",
-  "ui.help-default-languages-instructions": "Bạn có thể thiết lập {languages}. Ngôn ngữ nguồn và ngôn ngữ đích cho trình dịch được cấu hình riêng so với ngôn ngữ để dịch các lựa chọn."
+  "ui.help-default-languages-instructions": "Bạn có thể thiết lập {languages}. Ngôn ngữ nguồn và ngôn ngữ đích cho trình dịch được cấu hình riêng so với ngôn ngữ để dịch các lựa chọn.",
+  "ui.color-theme": "Giao diện màu",
+  "ui.color-theme-description": "Tự động theo giao diện trình duyệt hoặc chọn thủ công.",
+  "ui.color-theme-system": "Theo trình duyệt",
+  "ui.color-theme-light": "Sáng",
+  "ui.color-theme-dark": "Tối"
 }

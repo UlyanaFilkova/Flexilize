@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Kildetekst · {language}",
   "ui.help-transcription-and-speech-description": "Transkripsjonen viser hvordan det markerte ordet uttales. Med opplesning kan du høre uttalen med valgt {speed}.",
   "ui.help-translator-shortcut-instructions": "Bruk en tastatursnarvei. Du kan se standard snarvei eller sette din egen i {settings}.",
-  "ui.help-default-languages-instructions": "Du kan sette {languages}. Kilde- og målspråk for oversetteren er konfigurert separat fra språket som brukes for å oversette markeringer."
+  "ui.help-default-languages-instructions": "Du kan sette {languages}. Kilde- og målspråk for oversetteren er konfigurert separat fra språket som brukes for å oversette markeringer.",
+  "ui.color-theme": "Fargetema",
+  "ui.color-theme-description": "Følg nettleserens tema automatisk eller velg manuelt.",
+  "ui.color-theme-system": "Følg nettleseren",
+  "ui.color-theme-light": "Lyst",
+  "ui.color-theme-dark": "Mørkt"
 }

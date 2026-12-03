@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Texto original · {language}",
   "ui.help-transcription-and-speech-description": "La transcripción muestra cómo se pronuncia la palabra seleccionada. La lectura en voz alta permite escuchar su pronunciación a la {speed} seleccionada.",
   "ui.help-translator-shortcut-instructions": "Usa un atajo de teclado. Puedes ver el atajo predeterminado o configurar el tuyo en la {settings}.",
-  "ui.help-default-languages-instructions": "Puedes configurar los {languages}. Los idiomas de origen y destino para el traductor se configuran por separado del idioma para traducir selecciones."
+  "ui.help-default-languages-instructions": "Puedes configurar los {languages}. Los idiomas de origen y destino para el traductor se configuran por separado del idioma para traducir selecciones.",
+  "ui.color-theme": "Tema de color",
+  "ui.color-theme-description": "Seguir el tema del navegador automáticamente o elegirlo manualmente.",
+  "ui.color-theme-system": "Como el navegador",
+  "ui.color-theme-light": "Claro",
+  "ui.color-theme-dark": "Oscuro"
 }

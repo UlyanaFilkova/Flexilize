@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Lähdeteksti · {language}",
   "ui.help-transcription-and-speech-description": "Foneettinen kirjoitusasu näyttää, miten valittu sana lausutaan. Ääneenluku toistaa ääntämisen valitsemallasi {speed}.",
   "ui.help-translator-shortcut-instructions": "Käytä pikanäppäintä. Voit tarkistaa oletuspikanäppäimen tai määrittää oman {settings}.",
-  "ui.help-default-languages-instructions": "Voit määrittää {languages}. Kääntäjän lähde- ja kohdekielet asetetaan erikseen valitun tekstin käännöskielestä."
+  "ui.help-default-languages-instructions": "Voit määrittää {languages}. Kääntäjän lähde- ja kohdekielet asetetaan erikseen valitun tekstin käännöskielestä.",
+  "ui.color-theme": "Väriteema",
+  "ui.color-theme-description": "Seuraa selaimen teemaa automaattisesti tai valitse teema itse.",
+  "ui.color-theme-system": "Selaimen mukaan",
+  "ui.color-theme-light": "Vaalea",
+  "ui.color-theme-dark": "Tumma"
 }

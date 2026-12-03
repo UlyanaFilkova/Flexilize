@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "متن منبع · {language}",
   "ui.help-transcription-and-speech-description": "آوانویسی نشان می‌دهد واژهٔ انتخاب‌شده چگونه تلفظ می‌شود. با خواندن صوتی می‌توانید تلفظ آن را با {speed} انتخاب‌شده بشنوید.",
   "ui.help-translator-shortcut-instructions": "از میانبر صفحه‌کلید استفاده کنید. می‌توانید میانبر پیش‌فرض را مشاهده کنید یا میانبر خود را در {settings} تنظیم کنید.",
-  "ui.help-default-languages-instructions": "می‌توانید {languages} را تنظیم کنید. زبان‌های مبدا و مقصد برای مترجم به‌طور جداگانه از زبان ترجمه برای انتخاب‌ها پیکربندی می‌شوند."
+  "ui.help-default-languages-instructions": "می‌توانید {languages} را تنظیم کنید. زبان‌های مبدا و مقصد برای مترجم به‌طور جداگانه از زبان ترجمه برای انتخاب‌ها پیکربندی می‌شوند.",
+  "ui.color-theme": "پوستهٔ رنگی",
+  "ui.color-theme-description": "پوستهٔ مرورگر را خودکار دنبال کنید یا دستی انتخاب کنید.",
+  "ui.color-theme-system": "مطابق مرورگر",
+  "ui.color-theme-light": "روشن",
+  "ui.color-theme-dark": "تیره"
 }

@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Teksto ng pinagmulan · {language}",
   "ui.help-transcription-and-speech-description": "Ipinapakita ng transkripsyon kung paano bigkasin ang napiling salita. Gamitin ang pagsasalita upang marinig ang pagbigkas nito sa napiling {speed}.",
   "ui.help-translator-shortcut-instructions": "Gamitin ang shortcut sa keyboard. Maaari mong tingnan ang default na shortcut o itakda ang sarili mo sa {settings}.",
-  "ui.help-default-languages-instructions": "Maaari mong itakda ang {languages}. Ang pinagmulan at target na mga wika para sa tagasalin ay nakatakda nang hiwalay mula sa wika para sa pagsasalin ng mga napili."
+  "ui.help-default-languages-instructions": "Maaari mong itakda ang {languages}. Ang pinagmulan at target na mga wika para sa tagasalin ay nakatakda nang hiwalay mula sa wika para sa pagsasalin ng mga napili.",
+  "ui.color-theme": "Tema ng kulay",
+  "ui.color-theme-description": "Awtomatikong sundin ang tema ng browser o pumili nang manu-mano.",
+  "ui.color-theme-system": "Sundin ang browser",
+  "ui.color-theme-light": "Maliwanag",
+  "ui.color-theme-dark": "Madilim"
 }

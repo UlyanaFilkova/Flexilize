@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "نص المصدر · {language}",
   "ui.help-transcription-and-speech-description": "يوضح النسخ الصوتي كيفية نطق الكلمة المحددة. ويمكنك الاستماع إلى نطقها باستخدام الإلقاء الصوتي وفق {speed} التي تختارها.",
   "ui.help-translator-shortcut-instructions": "استخدم اختصار لوحة المفاتيح. يمكنك عرض الاختصار الافتراضي أو تعيين الخاص بك في {settings}.",
-  "ui.help-default-languages-instructions": "يمكنك تعيين {languages}. يتم تكوين لغات المصدر والهدف للمترجم بشكل منفصل عن اللغة لترجمة الاختيارات."
+  "ui.help-default-languages-instructions": "يمكنك تعيين {languages}. يتم تكوين لغات المصدر والهدف للمترجم بشكل منفصل عن اللغة لترجمة الاختيارات.",
+  "ui.color-theme": "سمة الألوان",
+  "ui.color-theme-description": "اتباع سمة المتصفح تلقائيًا أو اختيار السمة يدويًا.",
+  "ui.color-theme-system": "حسب المتصفح",
+  "ui.color-theme-light": "فاتحة",
+  "ui.color-theme-dark": "داكنة"
 }

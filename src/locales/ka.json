@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "წყაროს ტექსტი · {language}",
   "ui.help-transcription-and-speech-description": "ტრანსკრიფცია გიჩვენებთ, როგორ გამოითქმის მონიშნული სიტყვა. ხმოვანი წაკითხვა მის გამოთქმას არჩეული {speed} მოგასმენინებთ.",
   "ui.help-translator-shortcut-instructions": "გამოიყენეთ კლავიშების შორტკატები. თქვენ შეგიძლიათ ნახოთ ნაგულისხმები შორტკატი ან დაადგინოთ საკუთარი {settings}-ში.",
-  "ui.help-default-languages-instructions": "თქვენ შეგიძლიათ დაადგინოთ {languages}. თარჯიმანის საწყისი და მიზნობრივი ენები ცალკე იფორმებიან არჩეული ტექსტის თარჯიმნობის ენიდან."
+  "ui.help-default-languages-instructions": "თქვენ შეგიძლიათ დაადგინოთ {languages}. თარჯიმანის საწყისი და მიზნობრივი ენები ცალკე იფორმებიან არჩეული ტექსტის თარჯიმნობის ენიდან.",
+  "ui.color-theme": "ფერის თემა",
+  "ui.color-theme-description": "ავტომატურად გამოიყენეთ ბრაუზერის თემა ან აირჩიეთ ხელით.",
+  "ui.color-theme-system": "ბრაუზერის მიხედვით",
+  "ui.color-theme-light": "ღია",
+  "ui.color-theme-dark": "მუქი"
 }

@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "טקסט מקור · {language}",
   "ui.help-transcription-and-speech-description": "התעתיק מראה כיצד להגות את המילה שנבחרה. ההקראה מאפשרת לשמוע את ההגייה ב{speed} שנבחרה.",
   "ui.help-translator-shortcut-instructions": "השתמש בקיצור מקלדת. ניתן לצפות בקיצור ברירת המחדל או להגדיר קיצור משלך ב{settings}.",
-  "ui.help-default-languages-instructions": "ניתן להגדיר את ה-{languages}. שפות המקור והיעד עבור המתרגם מוגדרות בנפרד מהשפה לתרגום בחירות."
+  "ui.help-default-languages-instructions": "ניתן להגדיר את ה-{languages}. שפות המקור והיעד עבור המתרגם מוגדרות בנפרד מהשפה לתרגום בחירות.",
+  "ui.color-theme": "ערכת צבעים",
+  "ui.color-theme-description": "התאמה אוטומטית לערכת הנושא של הדפדפן או בחירה ידנית.",
+  "ui.color-theme-system": "לפי הדפדפן",
+  "ui.color-theme-light": "בהירה",
+  "ui.color-theme-dark": "כהה"
 }

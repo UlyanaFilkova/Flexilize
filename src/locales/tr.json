@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Kaynak metin · {language}",
   "ui.help-transcription-and-speech-description": "Çeviri yazı, seçilen sözcüğün nasıl telaffuz edildiğini gösterir. Seslendirme ile telaffuzu seçtiğiniz {speed} dinleyebilirsiniz.",
   "ui.help-translator-shortcut-instructions": "Klavye kısayolunu kullanın. Varsayılan kısayolu {settings} görebilir veya kendi kısayolunuzu belirleyebilirsiniz.",
-  "ui.help-default-languages-instructions": "{languages} belirleyebilirsiniz. Çeviricinin kaynak ve hedef dilleri, seçili metin çevirisinin dilinden ayrı olarak ayarlanır."
+  "ui.help-default-languages-instructions": "{languages} belirleyebilirsiniz. Çeviricinin kaynak ve hedef dilleri, seçili metin çevirisinin dilinden ayrı olarak ayarlanır.",
+  "ui.color-theme": "Renk teması",
+  "ui.color-theme-description": "Tarayıcı temasını otomatik olarak takip edin veya elle seçin.",
+  "ui.color-theme-system": "Tarayıcıya göre",
+  "ui.color-theme-light": "Açık",
+  "ui.color-theme-dark": "Koyu"
 }

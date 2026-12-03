@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Zdrojový text · {language}",
   "ui.help-transcription-and-speech-description": "Transkripce ukazuje, jak se vybrané slovo vyslovuje. Hlasové čtení umožňuje poslechnout si jeho výslovnost zvolenou {speed}.",
   "ui.help-translator-shortcut-instructions": "Použijte klávesovou zkratku. Výchozí zkratku můžete zobrazit nebo nastavit vlastní v {settings}.",
-  "ui.help-default-languages-instructions": "Můžete nastavit {languages}. Zdrojový a cílový jazyk pro překladač jsou konfigurovány samostatně od jazyka pro překlad výběru."
+  "ui.help-default-languages-instructions": "Můžete nastavit {languages}. Zdrojový a cílový jazyk pro překladač jsou konfigurovány samostatně od jazyka pro překlad výběru.",
+  "ui.color-theme": "Barevný motiv",
+  "ui.color-theme-description": "Automaticky přizpůsobit motiv prohlížeči nebo jej vybrat ručně.",
+  "ui.color-theme-system": "Podle prohlížeče",
+  "ui.color-theme-light": "Světlý",
+  "ui.color-theme-dark": "Tmavý"
 }

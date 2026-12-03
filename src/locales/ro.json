@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Text sursă · {language}",
   "ui.help-transcription-and-speech-description": "Transcrierea arată cum se pronunță cuvântul selectat. Redarea vocală permite ascultarea pronunției la {speed} aleasă.",
   "ui.help-translator-shortcut-instructions": "Folosiți o combinație de taste. Puteți vizualiza combinația de taste implicită sau vă puteți seta propria combinație în {settings}.",
-  "ui.help-default-languages-instructions": "Puteți seta {languages}. Limbile sursă și țintă pentru translator sunt configurate separat de limba pentru traducerea selecțiilor."
+  "ui.help-default-languages-instructions": "Puteți seta {languages}. Limbile sursă și țintă pentru translator sunt configurate separat de limba pentru traducerea selecțiilor.",
+  "ui.color-theme": "Temă de culori",
+  "ui.color-theme-description": "Urmează automat tema browserului sau alege manual.",
+  "ui.color-theme-system": "Ca în browser",
+  "ui.color-theme-light": "Luminoasă",
+  "ui.color-theme-dark": "Întunecată"
 }

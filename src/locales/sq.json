@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Teksti burim · {language}",
   "ui.help-transcription-and-speech-description": "Transkriptimi tregon si shqiptohet fjala e përzgjedhur. Leximi me zë ju lejon të dëgjoni shqiptimin me {speed} e zgjedhur.",
   "ui.help-translator-shortcut-instructions": "Përdor një shkurtore tastiere. Mund të shikoni shkurtoren e paracaktuar ose të vendosni tuajën në {settings}.",
-  "ui.help-default-languages-instructions": "Mundet të vendosni {languages}. Gjuhët burimore dhe të synuara për përkthyesin konfigurohen ndaras nga gjuha për përkthimin e përzgjedhjeve."
+  "ui.help-default-languages-instructions": "Mundet të vendosni {languages}. Gjuhët burimore dhe të synuara për përkthyesin konfigurohen ndaras nga gjuha për përkthimin e përzgjedhjeve.",
+  "ui.color-theme": "Tema e ngjyrave",
+  "ui.color-theme-description": "Ndiq automatikisht temën e shfletuesit ose zgjidhe manualisht.",
+  "ui.color-theme-system": "Sipas shfletuesit",
+  "ui.color-theme-light": "E çelët",
+  "ui.color-theme-dark": "E errët"
 }

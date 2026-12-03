@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Izvirno besedilo · {language}",
   "ui.help-transcription-and-speech-description": "Transkripcija pokaže, kako se izgovori izbrana beseda. Glasovno branje omogoča poslušanje izgovora pri izbrani {speed}.",
   "ui.help-translator-shortcut-instructions": "Uporabite tipkovnično bližnjico. Privzeto bližnjico si lahko ogledate ali nastavite svojo v {settings}.",
-  "ui.help-default-languages-instructions": "Lahko nastavite {languages}. Izhodni in ciljni jezik za prevajalnik sta nastavljena ločeno od jezika za prevajanje izbir."
+  "ui.help-default-languages-instructions": "Lahko nastavite {languages}. Izhodni in ciljni jezik za prevajalnik sta nastavljena ločeno od jezika za prevajanje izbir.",
+  "ui.color-theme": "Barvna tema",
+  "ui.color-theme-description": "Samodejno sledi temi brskalnika ali jo izberi ročno.",
+  "ui.color-theme-system": "Kot v brskalniku",
+  "ui.color-theme-light": "Svetla",
+  "ui.color-theme-dark": "Temna"
 }

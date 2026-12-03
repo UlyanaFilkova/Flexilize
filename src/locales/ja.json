@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "出典テキスト ·{language}",
   "ui.help-transcription-and-speech-description": "転写では、選択した単語の発音方法を表示します。音声を使用して選択した{speed}で発音を聞くことができます。",
   "ui.help-translator-shortcut-instructions": "キーボードショートカットを使用します。デフォルトのショートカットを表示するか、自分のショートカットを{settings}で設定できます。",
-  "ui.help-default-languages-instructions": "{languages}を設定できます。翻訳ツールのソース言語とターゲット言語は、選択範囲の翻訳用言語とは別に設定されています。"
+  "ui.help-default-languages-instructions": "{languages}を設定できます。翻訳ツールのソース言語とターゲット言語は、選択範囲の翻訳用言語とは別に設定されています。",
+  "ui.color-theme": "カラーテーマ",
+  "ui.color-theme-description": "ブラウザのテーマに自動で合わせるか、手動で選択します。",
+  "ui.color-theme-system": "ブラウザに合わせる",
+  "ui.color-theme-light": "ライト",
+  "ui.color-theme-dark": "ダーク"
 }

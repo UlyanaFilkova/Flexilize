@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Forrásszöveg · {language}",
   "ui.help-transcription-and-speech-description": "A fonetikus átírás megmutatja a kijelölt szó kiejtését. A felolvasással meghallgathatja a kiejtést a kiválasztott {speed}.",
   "ui.help-translator-shortcut-instructions": "Használjon billentyűparancsot. Az alapértelmezett billentyűparancsot a {settings} tekintheti meg, és ott adhat meg saját kombinációt.",
-  "ui.help-default-languages-instructions": "Beállíthatja az {languages}. A fordító forrás- és célnyelve külön állítható be a kijelölt szöveg fordítási nyelvétől."
+  "ui.help-default-languages-instructions": "Beállíthatja az {languages}. A fordító forrás- és célnyelve külön állítható be a kijelölt szöveg fordítási nyelvétől.",
+  "ui.color-theme": "Színtéma",
+  "ui.color-theme-description": "A böngésző témájának automatikus követése vagy kézi választás.",
+  "ui.color-theme-system": "Böngésző követése",
+  "ui.color-theme-light": "Világos",
+  "ui.color-theme-dark": "Sötét"
 }

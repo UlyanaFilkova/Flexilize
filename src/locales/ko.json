@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "원문 · {language}",
   "ui.help-transcription-and-speech-description": "전사는 선택한 단어를 어떻게 발음하는지 보여줍니다. 선택한 {speed}에서 발음을 듣기 위해 음성을 사용하세요.",
   "ui.help-translator-shortcut-instructions": "키보드 단축키를 사용하세요. 기본 단축키를 보거나 {settings}에서 자신만의 단축키를 설정할 수 있습니다.",
-  "ui.help-default-languages-instructions": "{languages}를 설정할 수 있습니다. 번역기의 원본 및 대상 언어는 선택 번역 언어와 별도로 구성됩니다."
+  "ui.help-default-languages-instructions": "{languages}를 설정할 수 있습니다. 번역기의 원본 및 대상 언어는 선택 번역 언어와 별도로 구성됩니다.",
+  "ui.color-theme": "색상 테마",
+  "ui.color-theme-description": "브라우저 테마를 자동으로 따르거나 직접 선택합니다.",
+  "ui.color-theme-system": "브라우저 설정 따르기",
+  "ui.color-theme-light": "밝게",
+  "ui.color-theme-dark": "어둡게"
 }

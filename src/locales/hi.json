@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "स्रोत पाठ · {language}",
   "ui.help-transcription-and-speech-description": "लिप्यंतरण बताता है कि चुने हुए शब्द का उच्चारण कैसे करें। चुनी गई {speed} पर उसका उच्चारण सुनने के लिए वाचन सुविधा का उपयोग करें।",
   "ui.help-translator-shortcut-instructions": "कीबोर्ड शॉर्टकट का उपयोग करें। आप डिफ़ॉल्ट शॉर्टकट देख सकते हैं या अपनी खुद की सेट कर सकते हैं {settings} में।",
-  "ui.help-default-languages-instructions": "आप {languages} सेट कर सकते हैं। ट्रांसलेटर के लिए स्रोत और लक्ष्य भाषाओं को चयनित भाषा से अलग से कॉन्फ़िगर किया गया है।"
+  "ui.help-default-languages-instructions": "आप {languages} सेट कर सकते हैं। ट्रांसलेटर के लिए स्रोत और लक्ष्य भाषाओं को चयनित भाषा से अलग से कॉन्फ़िगर किया गया है।",
+  "ui.color-theme": "रंग थीम",
+  "ui.color-theme-description": "ब्राउज़र की थीम अपने आप अपनाएँ या मैन्युअल रूप से चुनें।",
+  "ui.color-theme-system": "ब्राउज़र के अनुसार",
+  "ui.color-theme-light": "हल्की",
+  "ui.color-theme-dark": "गहरी"
 }

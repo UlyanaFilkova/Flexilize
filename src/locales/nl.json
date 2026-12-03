@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Brontekst · {language}",
   "ui.help-transcription-and-speech-description": "De transcriptie laat zien hoe je het geselecteerde woord uitspreekt. Met de voorleesfunctie hoor je de uitspraak op de gekozen {speed}.",
   "ui.help-translator-shortcut-instructions": "Gebruik een sneltoets. Je kunt de standaard sneltoets bekijken of je eigen sneltoets instellen in de {settings}.",
-  "ui.help-default-languages-instructions": "Je kunt de {languages} instellen. De bron- en doeltalen voor de vertaler worden afzonderlijk geconfigureerd van de taal voor het vertalen van selecties."
+  "ui.help-default-languages-instructions": "Je kunt de {languages} instellen. De bron- en doeltalen voor de vertaler worden afzonderlijk geconfigureerd van de taal voor het vertalen van selecties.",
+  "ui.color-theme": "Kleurthema",
+  "ui.color-theme-description": "Volg automatisch het browserthema of kies handmatig een thema.",
+  "ui.color-theme-system": "Browser volgen",
+  "ui.color-theme-light": "Licht",
+  "ui.color-theme-dark": "Donker"
 }

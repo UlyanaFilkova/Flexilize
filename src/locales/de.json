@@ -534,5 +534,10 @@
   "ui.help-source-text-language": "Quelltext · {language}",
   "ui.help-transcription-and-speech-description": "Die Lautschrift zeigt, wie das markierte Wort ausgesprochen wird. Mit der Sprachausgabe hören Sie die Aussprache in der gewählten {speed}.",
   "ui.help-translator-shortcut-instructions": "Verwenden Sie eine Tastenkombination. Sie können die Standard-Tastenkombination anzeigen oder Ihre eigene in den {settings} festlegen.",
-  "ui.help-default-languages-instructions": "Sie können die {languages} einstellen. Die Quell- und Zielsprache für den Übersetzer werden separat von der Sprache für die Übersetzung von Auswahlen konfiguriert."
+  "ui.help-default-languages-instructions": "Sie können die {languages} einstellen. Die Quell- und Zielsprache für den Übersetzer werden separat von der Sprache für die Übersetzung von Auswahlen konfiguriert.",
+  "ui.color-theme": "Farbschema",
+  "ui.color-theme-description": "Automatisch dem Browserdesign folgen oder ein Design manuell wählen.",
+  "ui.color-theme-system": "Wie im Browser",
+  "ui.color-theme-light": "Hell",
+  "ui.color-theme-dark": "Dunkel"
 }
